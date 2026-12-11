@@ -20,8 +20,8 @@
   },
   "homepage": "https://github.com/erikhofer/liquid-loading#readme",
   "devDependencies": {
-    "@babel/cli": "8.1.5",
-    "@babel/core": "8.1.5",
+    "@babel/cli": "8.1.7",
+    "@babel/core": "8.1.7",
     "@babel/preset-env": "8.1.5",
     "copyfiles": "2.4.1"
   }
